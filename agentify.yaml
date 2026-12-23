@@ -1,0 +1,14 @@
+# Agentify starter: Invoice and expense FAQ (https://agentify.fyi/templates/invoice-expense-faq)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Invoice and expense FAQ"
+framework: eve
+config:
+  agentSlug: invoice-expense-faq
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
